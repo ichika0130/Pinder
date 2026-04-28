@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Pinder",
+    "slug": "pinder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B6B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pinder.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Pinder uses your location to find pets near you.",
+        "NSPhotoLibraryUsageDescription": "Pinder needs photo library access to add pet photos.",
+        "NSCameraUsageDescription": "Pinder needs camera access to take pet photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6B6B"
+      },
+      "package": "com.pinder.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        { "locationWhenInUsePermission": "Pinder uses location to find pets near you." }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Pinder needs access to your photos for pet pictures." }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "apiBaseUrl": "http://localhost:3001"
+    }
+  }
+}
